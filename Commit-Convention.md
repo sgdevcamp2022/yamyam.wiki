@@ -1,4 +1,5 @@
 # 커밋 컨벤션<br>
+커밋 컨벤션은 [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)을 참고했습니다.
 ## 커밋 메시지 구조<br>
 
 ```
