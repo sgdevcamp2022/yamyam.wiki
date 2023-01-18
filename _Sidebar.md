@@ -13,3 +13,4 @@
 
 <h2>📒 회의록</h2>
 <li><a href="https://github.com/sgdevcamp2022/yamyam/wiki/2022.12.23-회의록">2022.12.23</li>
+<li><a href="https://github.com/sgdevcamp2022/yamyam/wiki/2022.12.30-회의록">2022.12.30</li>
