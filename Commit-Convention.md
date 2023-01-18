@@ -53,12 +53,11 @@ Footer
 
 ## 예시
 ```
-fix($compile): couple of unit tests for IE9
+[Feat] #12 로그인 기능 추가
 
-Older IEs serialize html uppercased, but IE9 does not...
-Would be better to expect case insensitive, unfortunately jasmine does
-not allow to user regexps for throw expectations.
+NoPoker 로그인 기능을 추가했습니다.
+JWT 토큰을 통해 로그인을 구현했습니다. 
+현재 hashmap을 통해 구현하였으나 추후 redis로 변경할 예정입니다 
 
-Closes #392
-Breaks foo.bar api, foo.baz should be used instead
+Closes #12
 ```
