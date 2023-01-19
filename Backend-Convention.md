@@ -1,6 +1,8 @@
 ## 1. Template Convention
 * Java : [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
+* Python : 
 
+<br><br>
 
 ## 2. Package Convention
 패키지에 대한 컨벤션입니다. 패키지 구조, 패키지 네이밍 컨벤션 등을 결정합니다.
