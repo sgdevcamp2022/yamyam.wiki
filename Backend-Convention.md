@@ -148,35 +148,52 @@ Versioning
 * JAVA 17
 * Python 3.10
 
+<br>
+
 ### 5.2 DataBase
 * postgreSQL 14.6
   * docker image: `docker pull postgres:14.6-alpine`
 * redis 7.0.7
   * docker image: `docker pull redis:7.0.7`
 
+<br>
 
 ### 5.3 Framework
 * SpringBoot 3.0
 * Django
 
+<br>
+
 ### 5.4 Test
 * jUnit5, AssertJ
 * 
+
+<br>
 
 ### 5.5 Logging
 * Logback
 * AWS CloudWatch
 
+<br>
+
 ### 5.6 Documentation
 * Swagger 
 * Micro Service 들을 통합할 수 있는 방법을 찾아봐야함. -> API Gateway에서 통합?
+
+<br>
 
 ### 5.7 Infra
 * Nginx
 * docker
 * AWS EC2
 
+<br>
+
 ### 5.8 ETC
+
+<br>
 
 ### 5.9 추후 고려
 * Log 분석 (ELK Stack)
+
+<br>
