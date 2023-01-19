@@ -11,7 +11,7 @@
 
 ## 3. HTTP Spec Convention
 * HTTP Header, Body 구조 컨벤션입니다.
-* 기본적으로 REST API 원칙을 준수합니다. 
+* 기본적으로 `REST API` 원칙을 준수합니다. 
 
 <br><br>
 
