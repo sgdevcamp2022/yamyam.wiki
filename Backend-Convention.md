@@ -11,6 +11,7 @@
 
 ## 3. HTTP Spec Convention
 * HTTP Header, Body 구조 컨벤션입니다.
+* 기본적으로 REST API 원칙을 준수합니다. 
 
 <br><br>
 
@@ -36,39 +37,39 @@
 <br><br>
 
 ## 5. Tech Stack
-### 6.1 Language
+### 5.1 Language
 * JAVA 17
 * Python 3.10
 
-### 6.2 DataBase
+### 5.2 DataBase
 * postgreSQL 14.6
   * docker image: `docker pull postgres:14.6-alpine`
 * redis 7.0.7
   * docker image: `docker pull redis:7.0.7`
 
 
-### 6.3 Framework
+### 5.3 Framework
 * SpringBoot 3.0
 * Django
 
-### 6.4 Test
+### 5.4 Test
 * jUnit5, AssertJ
 * 
 
-### 6.5 Logging
+### 5.5 Logging
 * Logback
 * AWS CloudWatch
 
-### 6.6 Documentation
+### 5.6 Documentation
 * Swagger 
 * Micro Service 들을 통합할 수 있는 방법을 찾아봐야함. -> API Gateway에서 통합?
 
-### 6.7 Infra
+### 5.7 Infra
 * Nginx
 * docker
 * AWS EC2
 
-### 6.8 ETC
+### 5.8 ETC
 
-### 6.9 추후 고려
+### 5.9 추후 고려
 * Log 분석 (ELK Stack)
