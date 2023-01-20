@@ -1,5 +1,7 @@
 ## 1. Template Convention
-C#: https://resources.unity.com/games/create-code-style-guide-e-book
+C#
+- https://resources.unity.com/games/create-code-style-guide-e-book
+- https://learn.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/coding-conventions
 
 <br><br>
 
