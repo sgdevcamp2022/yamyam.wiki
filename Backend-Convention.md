@@ -1,6 +1,6 @@
 ## 1. Template Convention
 * Java : [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
-* Python : 
+* Python : [PEP 8](https://peps.python.org/pep-0008/)
 
 <br><br>
 
@@ -146,7 +146,7 @@ Versioning
 ## 5. Tech Stack
 ### 5.1 Language
 * JAVA 17
-* Python 3.10
+* Python 3.11
 
 <br>
 
@@ -160,13 +160,13 @@ Versioning
 
 ### 5.3 Framework
 * SpringBoot 3.0
-* Django
+* Django 4.1
 
 <br>
 
 ### 5.4 Test
 * jUnit5, AssertJ
-* 
+* unittest, coverage.py
 
 <br>
 
