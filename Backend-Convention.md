@@ -146,7 +146,7 @@ Versioning
 ## 5. Tech Stack
 ### 5.1 Language
 * JAVA 17
-* Python 3.11
+* Python 3.11.1
 
 <br>
 
@@ -160,7 +160,7 @@ Versioning
 
 ### 5.3 Framework
 * SpringBoot 3.0
-* Django 4.1
+* Django 4.1.5
 
 <br>
 
